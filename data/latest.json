@@ -1,21 +1,21 @@
 {
   "status": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-28",
     "holding": "TQQQ",
-    "qqq_close": 680.8400268554688,
+    "qqq_close": 678.6699829101562,
     "reference_high": 758.3365478515625,
-    "current_drawdown_percent": -10.219278131279385,
+    "current_drawdown_percent": -10.505436559415337,
     "trigger_price": null,
     "recovery_price": 758.3365478515625
   },
   "metrics": {
     "start": "2010-02-11",
-    "end": "2026-12-24",
-    "observations": 4244,
-    "cagr_percent": 38.354256475207315,
-    "max_drawdown_percent": -76.48986209066572,
-    "sharpe_no_risk_free": 0.9046322229241974,
-    "ending_multiple": 238.73189010875643,
+    "end": "2026-12-28",
+    "observations": 4245,
+    "cagr_percent": 38.25262253655439,
+    "max_drawdown_percent": -76.48986662912264,
+    "sharpe_no_risk_free": 0.9034721307595018,
+    "ending_multiple": 236.62927394295494,
     "switch_count": 37
   }
 }
