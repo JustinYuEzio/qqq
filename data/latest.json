@@ -12,10 +12,10 @@
     "start": "2010-02-11",
     "end": "2026-12-31",
     "observations": 4248,
-    "cagr_percent": 37.608849843674165,
-    "max_drawdown_percent": -76.48986632202161,
-    "sharpe_no_risk_free": 0.8940319164117484,
-    "ending_multiple": 219.27971972606724,
+    "cagr_percent": 37.60884302851901,
+    "max_drawdown_percent": -76.48984937731808,
+    "sharpe_no_risk_free": 0.894031755259167,
+    "ending_multiple": 219.27953635943027,
     "switch_count": 37
   }
 }
